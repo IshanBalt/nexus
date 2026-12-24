@@ -1,6 +1,6 @@
 {
- "ranAt": "2026-12-24T11:06:17.532Z",
- "durationMs": 32581,
+ "ranAt": "2026-12-24T17:52:43.550Z",
+ "durationMs": 33495,
  "watched": 59,
  "excluded": [
   {
@@ -29,18 +29,18 @@
      "kind": "weather",
      "level": "high",
      "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.003.1",
-     "at": "2026-12-24T11:06:15.134Z",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.006.1",
+     "at": "2026-12-24T17:52:36.890Z",
      "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "high",
      "headline": "Flood Warning in force",
-     "detail": "Flood Warning issued December 24 at 5:09AM EST until December 24 at 10:15AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5a127250c885873785f55e50dc0580968428e97.001.1",
-     "at": "2026-12-24T11:06:15.134Z",
+     "detail": "Flood Warning issued December 24 at 10:06AM EST until December 24 at 1:15PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0fe3bd7150c57c7cac37f9affecbb815f59cf3c.001.1",
+     "at": "2026-12-24T17:52:36.890Z",
      "weight": 0.35
     },
     {
@@ -49,62 +49,12 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:06:15.134Z",
+     "at": "2026-12-24T17:52:36.890Z",
      "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:06:15.134Z",
-     "weight": 0.15
     }
    ],
    "gaps": [
-    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.02 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
-   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Betsy Ross",
-   "state": "PA",
-   "waterway": "Delaware River",
-   "lat": 39.9847942,
-   "lng": -75.0659033,
-   "score": 1,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.003.1",
-     "at": "2026-12-24T11:06:15.376Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:06:15.376Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:06:15.376Z",
-     "weight": 0.15
-    }
-   ],
-   "gaps": [
-    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.02 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.15 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -120,9 +70,9 @@
      "kind": "weather",
      "level": "high",
      "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.003.1",
-     "at": "2026-12-24T11:06:04.460Z",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.006.1",
+     "at": "2026-12-24T17:52:27.308Z",
      "weight": 0.35
     },
     {
@@ -131,25 +81,16 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:06:04.460Z",
+     "at": "2026-12-24T17:52:27.308Z",
      "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:06:04.460Z",
-     "weight": 0.15
     },
     {
      "kind": "river",
      "level": "high",
-     "headline": "Nearby gauge rising 2.90 ft in 24 h",
-     "detail": "Darby Creek near Darby, PA: stage 4.91 ft, discharge 1,010 cfs, up 2.90 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "headline": "Nearby gauge rising 3.17 ft in 24 h",
+     "detail": "Darby Creek near Darby, PA: stage 5.18 ft, discharge 1,130 cfs, up 3.17 ft over 24 h — this gauge is not on the channel the NTSB record names.",
      "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01475510/",
-     "at": "2026-12-24T05:00:00.000-05:00",
+     "at": "2026-12-24T12:00:00.000-05:00",
      "weight": 0.15
     }
    ],
@@ -168,18 +109,27 @@
      "kind": "weather",
      "level": "high",
      "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.004.1",
-     "at": "2026-12-24T11:06:14.308Z",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.007.1",
+     "at": "2026-12-24T17:52:35.699Z",
      "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "high",
      "headline": "Flood Warning in force",
-     "detail": "Flood Warning issued December 24 at 5:09AM EST until December 24 at 10:15AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5a127250c885873785f55e50dc0580968428e97.001.1",
-     "at": "2026-12-24T11:06:14.308Z",
+     "detail": "Flood Warning issued December 24 at 11:05AM EST until December 24 at 1:15PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e933fff06d753a4fc589f146ddbf31f9318e93f.001.1",
+     "at": "2026-12-24T17:52:35.699Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Warning in force",
+     "detail": "Flood Warning issued December 24 at 10:06AM EST until December 24 at 1:15PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0fe3bd7150c57c7cac37f9affecbb815f59cf3c.001.1",
+     "at": "2026-12-24T17:52:35.699Z",
      "weight": 0.35
     },
     {
@@ -188,187 +138,62 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:06:14.308Z",
+     "at": "2026-12-24T17:52:35.699Z",
      "weight": 0.35
     },
     {
-     "kind": "weather",
+     "kind": "river",
      "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:06:14.308Z",
-     "weight": 0.15
+     "headline": "Delaware River rising 1.88 ft in 24 h",
+     "detail": "Delaware River at Trenton NJ: stage 11.95 ft, discharge 27,000 cfs, up 1.88 ft over 24 h.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01463500/",
+     "at": "2026-12-24T12:15:00.000-05:00",
+     "weight": 0.18
     }
    ],
-   "gaps": [
-    "Delaware River at Trenton NJ: tidal record, 0.15 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
+   "gaps": [],
    "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
-   "name": "Reedy Point",
-   "state": "DE",
-   "waterway": "Chesapeake and Delaware Canal",
-   "lat": 39.5584456,
-   "lng": -75.5824037,
+   "name": "Newburgh-Beacon",
+   "state": "NY",
+   "waterway": "Hudson River",
+   "lat": 41.5194131,
+   "lng": -73.9968924,
    "score": 1,
    "signals": [
     {
      "kind": "weather",
      "level": "high",
-     "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.002.1",
-     "at": "2026-12-24T11:05:53.056Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:05:53.056Z",
+     "headline": "Flood Warning in force",
+     "detail": "Flood Warning issued December 24 at 9:06AM EST until December 24 at 3:00PM EST by NWS Albany NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e20ea6a6fded262bc4d9cce32a3dbdc9c83066da.001.1",
+     "at": "2026-12-24T17:52:25.531Z",
      "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "elevated",
      "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:05:53.056Z",
+     "detail": "Wind Advisory issued December 24 at 8:29AM EST until December 24 at 4:00PM EST by NWS Albany NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aed219b31896fdb017c0a9094d2c21a4ae6cfdf0.002.1",
+     "at": "2026-12-24T17:52:25.531Z",
      "weight": 0.15
-    }
-   ],
-   "gaps": [
-    "DELAWARE RIVER AT NEW CASTLE, DE: tidal record, 5.97 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
-   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Saint Georges",
-   "state": "DE",
-   "waterway": "Chesapeake and Delaware Canal",
-   "lat": 39.5524948,
-   "lng": -75.6507773,
-   "score": 1,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.002.1",
-     "at": "2026-12-24T11:05:53.343Z",
-     "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "high",
      "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:05:53.343Z",
+     "detail": "Flood Watch issued December 24 at 1:34AM EST until December 25 at 7:00PM EST by NWS Albany NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e787956ffc6fa2e42b48297fcfff123162f9fb05.001.1",
+     "at": "2026-12-24T17:52:25.531Z",
      "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:05:53.343Z",
-     "weight": 0.15
     }
    ],
    "gaps": [
-    "DELAWARE RIVER AT NEW CASTLE, DE: tidal record, 5.97 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "no USGS gauge within ~13 km"
    ],
-   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Summit",
-   "state": "DE",
-   "waterway": "Chesapeake and Delaware Canal",
-   "lat": 39.54148,
-   "lng": -75.73824,
-   "score": 1,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.002.1",
-     "at": "2026-12-24T11:05:58.156Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:05:58.156Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:05:58.156Z",
-     "weight": 0.15
-    }
-   ],
-   "gaps": [
-    "C AND D CANAL NR DELAWARE CITY, DE: tidal record, 5.16 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
-   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Walt Whitman",
-   "state": "PA",
-   "waterway": "Delaware River",
-   "lat": 39.9072951,
-   "lng": -75.1410302,
-   "score": 1,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Coastal Flood Warning in force",
-     "detail": "Coastal Flood Warning issued December 24 at 5:28AM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6415e01d3c4cfc02ccd4b3985df701b46586e89f.003.1",
-     "at": "2026-12-24T11:06:16.550Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
-     "at": "2026-12-24T11:06:16.550Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d322dcfaf5e9cc72562a2fd1ee6945217dc88d74.001.1",
-     "at": "2026-12-24T11:06:16.550Z",
-     "weight": 0.15
-    }
-   ],
-   "gaps": [
-    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.02 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
-   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Bourne",
@@ -384,7 +209,7 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 12:53AM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e9dc7d17721b19128ab3bcd2ee87d2a380f3feb.001.1",
-     "at": "2026-12-24T11:06:01.689Z",
+     "at": "2026-12-24T17:52:22.379Z",
      "weight": 0.35
     },
     {
@@ -393,7 +218,7 @@
      "headline": "High Wind Warning in force",
      "detail": "High Wind Warning issued December 24 at 12:49AM EST until December 25 at 1:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8cd7888bae3ac7cc5821ca25412bb8fdc2d9fd7a.001.1",
-     "at": "2026-12-24T11:06:01.689Z",
+     "at": "2026-12-24T17:52:22.379Z",
      "weight": 0.35
     },
     {
@@ -402,12 +227,12 @@
      "headline": "Coastal Flood Advisory in force",
      "detail": "Coastal Flood Advisory issued December 24 at 12:45AM EST until December 25 at 1:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad268ee1f7f98bf54c0bcaf87aefd443333078a5.001.1",
-     "at": "2026-12-24T11:06:01.689Z",
+     "at": "2026-12-24T17:52:22.379Z",
      "weight": 0.05
     }
    ],
    "gaps": [
-    "MILL CREEK AT SANDWICH, MA: tidal record, 0.40 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "MILL CREEK AT SANDWICH, MA: tidal record, 0.83 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -425,7 +250,7 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 12:53AM EST until December 25 at 10:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e9dc7d17721b19128ab3bcd2ee87d2a380f3feb.001.1",
-     "at": "2026-12-24T11:06:02.334Z",
+     "at": "2026-12-24T17:52:23.175Z",
      "weight": 0.35
     },
     {
@@ -434,7 +259,7 @@
      "headline": "High Wind Warning in force",
      "detail": "High Wind Warning issued December 24 at 12:49AM EST until December 25 at 1:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8cd7888bae3ac7cc5821ca25412bb8fdc2d9fd7a.001.1",
-     "at": "2026-12-24T11:06:02.334Z",
+     "at": "2026-12-24T17:52:23.175Z",
      "weight": 0.35
     },
     {
@@ -443,39 +268,190 @@
      "headline": "Coastal Flood Advisory in force",
      "detail": "Coastal Flood Advisory issued December 24 at 12:45AM EST until December 25 at 1:00AM EST by NWS Boston/Norton MA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad268ee1f7f98bf54c0bcaf87aefd443333078a5.001.1",
-     "at": "2026-12-24T11:06:02.334Z",
+     "at": "2026-12-24T17:52:23.175Z",
      "weight": 0.05
     }
    ],
    "gaps": [
-    "MILL CREEK AT SANDWICH, MA: tidal record, 0.40 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "MILL CREEK AT SANDWICH, MA: tidal record, 0.83 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
-   "name": "Vincent R. Casciano",
-   "state": "NJ",
-   "waterway": "Newark Bay",
-   "lat": 40.6946123,
-   "lng": -74.1160441,
-   "score": 0.89,
+   "name": "Betsy Ross",
+   "state": "PA",
+   "waterway": "Delaware River",
+   "lat": 39.9847942,
+   "lng": -75.0659033,
+   "score": 0.9,
    "signals": [
     {
      "kind": "weather",
-     "level": "notable",
-     "headline": "Flood Advisory in force",
-     "detail": "Flood Advisory issued December 24 at 5:34AM EST until December 24 at 8:30AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd728f9f27cd0fde7d6004a6e6e82183a5467ecd.001.1",
-     "at": "2026-12-24T11:06:09.675Z",
-     "weight": 0.05
+     "level": "high",
+     "headline": "Coastal Flood Warning in force",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.006.1",
+     "at": "2026-12-24T17:52:32.100Z",
+     "weight": 0.35
     },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+     "at": "2026-12-24T17:52:32.100Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.15 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Reedy Point",
+   "state": "DE",
+   "waterway": "Chesapeake and Delaware Canal",
+   "lat": 39.5584456,
+   "lng": -75.5824037,
+   "score": 0.9,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Coastal Flood Warning in force",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.005.1",
+     "at": "2026-12-24T17:52:15.813Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+     "at": "2026-12-24T17:52:15.813Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "DELAWARE RIVER AT NEW CASTLE, DE: tidal record, 7.47 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Saint Georges",
+   "state": "DE",
+   "waterway": "Chesapeake and Delaware Canal",
+   "lat": 39.5524948,
+   "lng": -75.6507773,
+   "score": 0.9,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Coastal Flood Warning in force",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.005.1",
+     "at": "2026-12-24T17:52:15.324Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+     "at": "2026-12-24T17:52:15.324Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "USGS unreachable: fetch failed"
+   ],
+   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Summit",
+   "state": "DE",
+   "waterway": "Chesapeake and Delaware Canal",
+   "lat": 39.54148,
+   "lng": -75.73824,
+   "score": 0.9,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Coastal Flood Warning in force",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 2:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.005.1",
+     "at": "2026-12-24T17:52:23.274Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+     "at": "2026-12-24T17:52:23.274Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "C AND D CANAL NR DELAWARE CITY, DE: tidal record, 6.63 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Walt Whitman",
+   "state": "PA",
+   "waterway": "Delaware River",
+   "lat": 39.9072951,
+   "lng": -75.1410302,
+   "score": 0.9,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Coastal Flood Warning in force",
+     "detail": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 5:00PM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8f9aed2c04fac23512fdb6b118d7624ea3a2e29a.006.1",
+     "at": "2026-12-24T17:52:30.978Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23602fa4ee07981fbaa5956cebe8f0c14ecc7916.001.1",
+     "at": "2026-12-24T17:52:30.978Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "Delaware River at Penn's Landing, Philadelphia, PA: tidal record, 8.15 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Coastal Flood Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Outerbridge Crossing",
+   "state": "NY",
+   "waterway": "Arthur Kill",
+   "lat": 40.5252739,
+   "lng": -74.2384605,
+   "score": 0.85,
+   "signals": [
     {
      "kind": "weather",
      "level": "high",
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
-     "at": "2026-12-24T11:06:09.675Z",
+     "at": "2026-12-24T17:52:27.508Z",
      "weight": 0.35
     },
     {
@@ -484,26 +460,56 @@
      "headline": "Wind Advisory in force",
      "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
-     "at": "2026-12-24T11:06:09.675Z",
+     "at": "2026-12-24T17:52:27.508Z",
      "weight": 0.15
     },
     {
+     "kind": "river",
+     "level": "high",
+     "headline": "Nearby gauge rising 2.04 ft in 24 h",
+     "detail": "RICHMOND CREEK AT LIGHTHOUSE AVE AT RICHMOND NY: stage 3.10 ft, up 2.04 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01376534/",
+     "at": "2026-12-24T11:45:00.000-05:00",
+     "weight": 0.15
+    }
+   ],
+   "gaps": [],
+   "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Vincent R. Casciano",
+   "state": "NJ",
+   "waterway": "Newark Bay",
+   "lat": 40.6946123,
+   "lng": -74.1160441,
+   "score": 0.85,
+   "signals": [
+    {
      "kind": "weather",
-     "level": "notable",
-     "headline": "Coastal Flood Advisory in force",
-     "detail": "Coastal Flood Advisory issued December 23 at 3:06PM EST until December 24 at 10:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77a7a41945dd8af241b2cabdb0ce175fe627e184.005.2",
-     "at": "2026-12-24T11:06:09.675Z",
-     "weight": 0.05
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
+     "at": "2026-12-24T17:52:25.260Z",
+     "weight": 0.35
+    },
+    {
+     "kind": "weather",
+     "level": "elevated",
+     "headline": "Wind Advisory in force",
+     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
+     "at": "2026-12-24T17:52:25.260Z",
+     "weight": 0.15
     },
     {
      "kind": "river",
-     "level": "elevated",
-     "headline": "Nearby gauge rising 1.15 ft in 24 h",
-     "detail": "Third River at Bloomfield NJ: stage 3.17 ft, up 1.15 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "level": "high",
+     "headline": "Nearby gauge rising 4.01 ft in 24 h",
+     "detail": "Third River at Bloomfield NJ: stage 6.03 ft, up 4.01 ft over 24 h — this gauge is not on the channel the NTSB record names.",
      "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01392170/",
-     "at": "2026-12-24T05:00:00.000-05:00",
-     "weight": 0.09
+     "at": "2026-12-24T11:50:00.000-05:00",
+     "weight": 0.15
     }
    ],
    "gaps": [],
@@ -515,7 +521,7 @@
    "waterway": "Hudson River",
    "lat": 40.8523792,
    "lng": -73.9566274,
-   "score": 0.75,
+   "score": 0.79,
    "signals": [
     {
      "kind": "weather",
@@ -523,7 +529,7 @@
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
-     "at": "2026-12-24T11:06:08.267Z",
+     "at": "2026-12-24T17:52:26.364Z",
      "weight": 0.35
     },
     {
@@ -532,63 +538,20 @@
      "headline": "Wind Advisory in force",
      "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
-     "at": "2026-12-24T11:06:08.267Z",
+     "at": "2026-12-24T17:52:26.364Z",
      "weight": 0.15
     },
     {
-     "kind": "weather",
-     "level": "notable",
-     "headline": "Coastal Flood Advisory in force",
-     "detail": "Coastal Flood Advisory issued December 23 at 3:06PM EST until December 24 at 10:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77a7a41945dd8af241b2cabdb0ce175fe627e184.005.2",
-     "at": "2026-12-24T11:06:08.267Z",
-     "weight": 0.05
-    }
-   ],
-   "gaps": [
-    "BRONX RIVER AT NY BOTANICAL GARDEN AT BRONX NY: stage steady at 0.87 ft over 24 h"
-   ],
-   "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Manhattan",
-   "state": "NY",
-   "waterway": "East River",
-   "lat": 40.7069642,
-   "lng": -73.9904592,
-   "score": 0.75,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
-     "at": "2026-12-24T11:06:05.880Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
+     "kind": "river",
      "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
-     "at": "2026-12-24T11:06:05.880Z",
-     "weight": 0.15
-    },
-    {
-     "kind": "weather",
-     "level": "notable",
-     "headline": "Coastal Flood Advisory in force",
-     "detail": "Coastal Flood Advisory issued December 23 at 3:06PM EST until December 24 at 10:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77a7a41945dd8af241b2cabdb0ce175fe627e184.005.2",
-     "at": "2026-12-24T11:06:05.880Z",
-     "weight": 0.05
+     "headline": "Nearby gauge rising 1.98 ft in 24 h",
+     "detail": "BRONX RIVER AT NY BOTANICAL GARDEN AT BRONX NY: stage 2.70 ft, discharge 816 cfs, up 1.98 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01302020/",
+     "at": "2026-12-24T11:30:00.000-05:00",
+     "weight": 0.09
     }
    ],
-   "gaps": [
-    "no USGS gauge within ~13 km"
-   ],
+   "gaps": [],
    "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
@@ -601,21 +564,21 @@
    "signals": [
     {
      "kind": "weather",
+     "level": "elevated",
+     "headline": "Wind Advisory in force",
+     "detail": "Wind Advisory issued December 24 at 6:16AM EST until December 25 at 7:00AM EST by NWS Gray ME",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f2f590f47c760594cf427e7a2800abe38899ebd4.002.1",
+     "at": "2026-12-24T17:52:25.196Z",
+     "weight": 0.15
+    },
+    {
+     "kind": "weather",
      "level": "high",
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 1:30AM EST until December 25 at 7:00PM EST by NWS Gray ME",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e942770cfd064a947d6d063de9f5706949cc941.001.1",
-     "at": "2026-12-24T11:06:03.798Z",
+     "at": "2026-12-24T17:52:25.196Z",
      "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 23 at 9:43PM EST until December 25 at 7:00AM EST by NWS Gray ME",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2fb8849d275ab3aa90ee52e8655970832dcf4df3.004.1",
-     "at": "2026-12-24T11:06:03.798Z",
-     "weight": 0.15
     },
     {
      "kind": "weather",
@@ -623,121 +586,39 @@
      "headline": "Coastal Flood Advisory in force",
      "detail": "Coastal Flood Advisory issued December 23 at 2:48PM EST until December 24 at 1:00PM EST by NWS Gray ME",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.684fc991ca52c08e6e5fe043f5f1a299afde6d2b.001.1",
-     "at": "2026-12-24T11:06:03.798Z",
+     "at": "2026-12-24T17:52:25.196Z",
      "weight": 0.05
     }
    ],
    "gaps": [
-    "WINNICUT RIVER AT GREENLAND, NR PORTSMOUTH, NH: tidal record, 0.05 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "WINNICUT RIVER AT GREENLAND, NR PORTSMOUTH, NH: tidal record, 0.02 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
-   "name": "Outerbridge Crossing",
-   "state": "NY",
-   "waterway": "Arthur Kill",
-   "lat": 40.5252739,
-   "lng": -74.2384605,
-   "score": 0.75,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
-     "at": "2026-12-24T11:06:08.418Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
-     "at": "2026-12-24T11:06:08.418Z",
-     "weight": 0.15
-    },
-    {
-     "kind": "weather",
-     "level": "notable",
-     "headline": "Coastal Flood Advisory in force",
-     "detail": "Coastal Flood Advisory issued December 23 at 3:06PM EST until December 24 at 10:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77a7a41945dd8af241b2cabdb0ce175fe627e184.005.2",
-     "at": "2026-12-24T11:06:08.418Z",
-     "weight": 0.05
-    }
-   ],
-   "gaps": [
-    "RICHMOND CREEK AT LIGHTHOUSE AVE AT RICHMOND NY: stage steady at 1.29 ft over 24 h"
-   ],
-   "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Williamsburg",
+   "name": "Manhattan",
    "state": "NY",
    "waterway": "East River",
-   "lat": 40.7135807,
-   "lng": -73.9721363,
-   "score": 0.75,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "high",
-     "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
-     "at": "2026-12-24T11:06:06.541Z",
-     "weight": 0.35
-    },
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
-     "at": "2026-12-24T11:06:06.541Z",
-     "weight": 0.15
-    },
-    {
-     "kind": "weather",
-     "level": "notable",
-     "headline": "Coastal Flood Advisory in force",
-     "detail": "Coastal Flood Advisory issued December 23 at 3:06PM EST until December 24 at 10:00AM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77a7a41945dd8af241b2cabdb0ce175fe627e184.005.2",
-     "at": "2026-12-24T11:06:06.541Z",
-     "weight": 0.05
-    }
-   ],
-   "gaps": [
-    "no USGS gauge within ~13 km"
-   ],
-   "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Newburgh-Beacon",
-   "state": "NY",
-   "waterway": "Hudson River",
-   "lat": 41.5194131,
-   "lng": -73.9968924,
+   "lat": 40.7069642,
+   "lng": -73.9904592,
    "score": 0.7,
    "signals": [
     {
      "kind": "weather",
      "level": "high",
      "headline": "Flood Watch in force",
-     "detail": "Flood Watch issued December 24 at 1:34AM EST until December 25 at 7:00PM EST by NWS Albany NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e787956ffc6fa2e42b48297fcfff123162f9fb05.001.1",
-     "at": "2026-12-24T11:06:06.902Z",
+     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
+     "at": "2026-12-24T17:52:24.478Z",
      "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "elevated",
      "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 1:25AM EST until December 24 at 4:00PM EST by NWS Albany NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb5467bc1fef5c2857be31a2c9e461a81f646fec.002.1",
-     "at": "2026-12-24T11:06:06.902Z",
+     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
+     "at": "2026-12-24T17:52:24.478Z",
      "weight": 0.15
     }
    ],
@@ -756,25 +637,57 @@
    "signals": [
     {
      "kind": "weather",
+     "level": "elevated",
+     "headline": "Wind Advisory in force",
+     "detail": "Wind Advisory issued December 24 at 8:29AM EST until December 24 at 4:00PM EST by NWS Albany NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aed219b31896fdb017c0a9094d2c21a4ae6cfdf0.002.1",
+     "at": "2026-12-24T17:52:27.298Z",
+     "weight": 0.15
+    },
+    {
+     "kind": "weather",
      "level": "high",
      "headline": "Flood Watch in force",
      "detail": "Flood Watch issued December 24 at 1:34AM EST until December 25 at 7:00PM EST by NWS Albany NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e787956ffc6fa2e42b48297fcfff123162f9fb05.001.1",
-     "at": "2026-12-24T11:06:07.960Z",
+     "at": "2026-12-24T17:52:27.298Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "KINDERHOOK CREEK AT ROSSMAN NY: tidal record, 0.44 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Williamsburg",
+   "state": "NY",
+   "waterway": "East River",
+   "lat": 40.7135807,
+   "lng": -73.9721363,
+   "score": 0.7,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Flood Watch in force",
+     "detail": "Flood Watch issued December 24 at 2:31AM EST until December 25 at 7:00AM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6715a2c22be348a1ffa2d78179010789290baddf.001.1",
+     "at": "2026-12-24T17:52:25.287Z",
      "weight": 0.35
     },
     {
      "kind": "weather",
      "level": "elevated",
      "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 1:25AM EST until December 24 at 4:00PM EST by NWS Albany NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb5467bc1fef5c2857be31a2c9e461a81f646fec.002.1",
-     "at": "2026-12-24T11:06:07.960Z",
+     "detail": "Wind Advisory issued December 24 at 1:18AM EST until December 24 at 7:00PM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5a3c2c8e53c37e98ce8b6c31c85b2ee7fdcf4dc.004.1",
+     "at": "2026-12-24T17:52:25.287Z",
      "weight": 0.15
     }
    ],
    "gaps": [
-    "KINDERHOOK CREEK AT ROSSMAN NY: tidal record, 0.03 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "no USGS gauge within ~13 km"
    ],
    "verdict": "Flood Watch in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -790,14 +703,37 @@
      "kind": "weather",
      "level": "high",
      "headline": "Freeze Warning in force",
-     "detail": "Freeze Warning issued December 24 at 12:03AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b6619c107bac9cf3672e6b6ed7eb1b2b362d828.001.1",
-     "at": "2026-12-24T11:06:00.231Z",
+     "detail": "Freeze Warning issued December 24 at 11:34AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b83c6fadb32539bedd83c53d0d5af3f862edbe6.002.1",
+     "at": "2026-12-24T17:52:31.053Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "Airline Canal at Blind River near Gramercy, LA: tidal record, 0.31 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "USGS unreachable: fetch failed"
+   ],
+   "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Greater New Orleans",
+   "state": "LA",
+   "waterway": "Mississippi River",
+   "lat": 29.9377577,
+   "lng": -90.0568725,
+   "score": 0.55,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Freeze Warning in force",
+     "detail": "Freeze Warning issued December 24 at 11:34AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b83c6fadb32539bedd83c53d0d5af3f862edbe6.001.1",
+     "at": "2026-12-24T17:52:19.175Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "Mississippi River at Belle Chasse, LA: tidal record, 1.59 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -813,14 +749,37 @@
      "kind": "weather",
      "level": "high",
      "headline": "Freeze Warning in force",
-     "detail": "Freeze Warning issued December 24 at 12:03AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b6619c107bac9cf3672e6b6ed7eb1b2b362d828.001.1",
-     "at": "2026-12-24T11:05:58.590Z",
+     "detail": "Freeze Warning issued December 24 at 11:34AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b83c6fadb32539bedd83c53d0d5af3f862edbe6.002.1",
+     "at": "2026-12-24T17:52:21.003Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "Davis Pond Freshwater Diversion near Boutte, LA: tidal record, 0.17 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "Davis Pond Freshwater Diversion near Boutte, LA: tidal record, 0.16 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+   ],
+   "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Huey P. Long",
+   "state": "LA",
+   "waterway": "Mississippi River",
+   "lat": 29.9421682,
+   "lng": -90.1665627,
+   "score": 0.55,
+   "signals": [
+    {
+     "kind": "weather",
+     "level": "high",
+     "headline": "Freeze Warning in force",
+     "detail": "Freeze Warning issued December 24 at 11:34AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b83c6fadb32539bedd83c53d0d5af3f862edbe6.001.1",
+     "at": "2026-12-24T17:52:18.119Z",
+     "weight": 0.35
+    }
+   ],
+   "gaps": [
+    "L. Cataouatche at Whiskey Canal S of Waggaman, LA: stage steady over 24 h"
    ],
    "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -835,17 +794,17 @@
     {
      "kind": "weather",
      "level": "high",
-     "headline": "Freeze Watch in force",
-     "detail": "Freeze Watch issued December 23 at 9:08PM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dbf384c1b12b1a99aa89a6428d3345b4ece815db.001.1",
-     "at": "2026-12-24T11:05:58.253Z",
+     "headline": "Freeze Warning in force",
+     "detail": "Freeze Warning issued December 24 at 10:30AM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1edf575afa2dadb9df43f0c766a24fd69ef38c4.001.2",
+     "at": "2026-12-24T17:52:20.233Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "Calcasieu River at Hwy 171 at Moss Bluff, LA: tidal record, 1.39 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "Calcasieu River at Hwy 171 at Moss Bluff, LA: tidal record, 1.08 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
-   "verdict": "Freeze Watch in force. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Rainbow",
@@ -858,17 +817,17 @@
     {
      "kind": "weather",
      "level": "high",
-     "headline": "Freeze Watch in force",
-     "detail": "Freeze Watch issued December 23 at 9:08PM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dbf384c1b12b1a99aa89a6428d3345b4ece815db.001.1",
-     "at": "2026-12-24T11:06:16.380Z",
+     "headline": "Freeze Warning in force",
+     "detail": "Freeze Warning issued December 24 at 10:30AM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1edf575afa2dadb9df43f0c766a24fd69ef38c4.001.2",
+     "at": "2026-12-24T17:52:33.707Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "Cow Bayou at SH 87 nr Bridge City, TX: stage steady at -0.51 ft over 24 h"
+    "Cow Bayou at SH 87 nr Bridge City, TX: stage steady at -1.58 ft over 24 h"
    ],
-   "verdict": "Freeze Watch in force. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Sunshine",
@@ -882,14 +841,14 @@
      "kind": "weather",
      "level": "high",
      "headline": "Freeze Warning in force",
-     "detail": "Freeze Warning issued December 24 at 12:03AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b6619c107bac9cf3672e6b6ed7eb1b2b362d828.001.1",
-     "at": "2026-12-24T11:05:58.572Z",
+     "detail": "Freeze Warning issued December 24 at 11:34AM CST until December 25 at 8:00AM CST by NWS New Orleans LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b83c6fadb32539bedd83c53d0d5af3f862edbe6.002.1",
+     "at": "2026-12-24T17:52:23.081Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "USGS unreachable: fetch failed"
+    "Panama Canal at Hwy 44 near Gonzales, LA: tidal record, 0.18 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -904,17 +863,17 @@
     {
      "kind": "weather",
      "level": "high",
-     "headline": "Freeze Watch in force",
-     "detail": "Freeze Watch issued December 23 at 9:08PM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dbf384c1b12b1a99aa89a6428d3345b4ece815db.001.1",
-     "at": "2026-12-24T11:06:16.583Z",
+     "headline": "Freeze Warning in force",
+     "detail": "Freeze Warning issued December 24 at 10:30AM CST until December 25 at 9:00AM CST by NWS Lake Charles LA",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1edf575afa2dadb9df43f0c766a24fd69ef38c4.001.2",
+     "at": "2026-12-24T17:52:33.151Z",
      "weight": 0.35
     }
    ],
    "gaps": [
-    "Cow Bayou at SH 87 nr Bridge City, TX: stage steady at -0.51 ft over 24 h"
+    "Cow Bayou at SH 87 nr Bridge City, TX: stage steady at -1.58 ft over 24 h"
    ],
-   "verdict": "Freeze Watch in force. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Freeze Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Chicago Skyway Calumet River",
@@ -927,75 +886,45 @@
     {
      "kind": "river",
      "level": "high",
-     "headline": "Calumet River rising 2.23 ft in 24 h",
-     "detail": "LITTLE CALUMET RIVER AT SOUTH HOLLAND, IL: stage 8.50 ft, discharge 453 cfs, up 2.23 ft over 24 h.",
+     "headline": "Calumet River rising 2.31 ft in 24 h",
+     "detail": "LITTLE CALUMET RIVER AT SOUTH HOLLAND, IL: stage 8.70 ft, discharge 489 cfs, up 2.31 ft over 24 h.",
      "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/05536290/",
-     "at": "2026-12-24T03:45:00.000-06:00",
+     "at": "2026-12-24T10:45:00.000-06:00",
      "weight": 0.3
     }
    ],
    "gaps": [],
-   "verdict": "Calumet River rising 2.23 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Calumet River rising 2.31 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
   },
   {
-   "name": "LUC-00002-1862",
-   "state": "OH",
-   "waterway": "Maumee River",
-   "lat": 41.64126,
-   "lng": -83.53514,
+   "name": "Verrazano Narrows",
+   "state": "NY",
+   "waterway": "The Narrows",
+   "lat": 40.6063358,
+   "lng": -74.0454441,
    "score": 0.5,
    "signals": [
     {
      "kind": "weather",
      "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 3:11AM EST until December 24 at 10:00AM EST by NWS Cleveland OH",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d3dc76c08f314845890ce3bb7e4468a80dc0b2d8.001.1",
-     "at": "2026-12-24T11:06:17.531Z",
+     "headline": "Gale Warning in force",
+     "detail": "Gale Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.002.1",
+     "at": "2026-12-24T17:52:24.229Z",
      "weight": 0.15
     },
     {
      "kind": "river",
      "level": "high",
-     "headline": "Nearby gauge rising 3.03 ft in 24 h",
-     "detail": "Ottawa River at University of Toledo, Toledo OH: stage 6.05 ft, discharge 267 cfs, up 3.03 ft over 24 h — this gauge is not on the channel the NTSB record names.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04177000/",
-     "at": "2026-12-24T04:30:00.000-05:00",
+     "headline": "Nearby gauge rising 2.04 ft in 24 h",
+     "detail": "RICHMOND CREEK AT LIGHTHOUSE AVE AT RICHMOND NY: stage 3.10 ft, up 2.04 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01376534/",
+     "at": "2026-12-24T11:45:00.000-05:00",
      "weight": 0.15
     }
    ],
    "gaps": [],
-   "verdict": "Wind Advisory in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "LUC-01W02-0002",
-   "state": "OH",
-   "waterway": "Maumee River",
-   "lat": 41.65165,
-   "lng": -83.52704,
-   "score": 0.5,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Wind Advisory in force",
-     "detail": "Wind Advisory issued December 24 at 3:11AM EST until December 24 at 10:00AM EST by NWS Cleveland OH",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d3dc76c08f314845890ce3bb7e4468a80dc0b2d8.001.1",
-     "at": "2026-12-24T11:06:16.981Z",
-     "weight": 0.15
-    },
-    {
-     "kind": "river",
-     "level": "high",
-     "headline": "Nearby gauge rising 3.03 ft in 24 h",
-     "detail": "Ottawa River at University of Toledo, Toledo OH: stage 6.05 ft, discharge 267 cfs, up 3.03 ft over 24 h — this gauge is not on the channel the NTSB record names.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04177000/",
-     "at": "2026-12-24T04:30:00.000-05:00",
-     "weight": 0.15
-    }
-   ],
-   "gaps": [],
-   "verdict": "Wind Advisory in force. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Gale Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "William Preston Lane Jr.",
@@ -1008,110 +937,26 @@
     {
      "kind": "weather",
      "level": "elevated",
-     "headline": "Gale Watch in force",
-     "detail": "Gale Watch issued December 24 at 4:17AM EST until December 25 at 5:00PM EST by NWS Baltimore MD/Washington DC",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.813b952c8eed17444e02bea9ec0fb3efc4ada3c7.001.3",
-     "at": "2026-12-24T11:06:06.870Z",
+     "headline": "Gale Warning in force",
+     "detail": "Gale Warning issued December 24 at 12:34PM EST until December 24 at 1:00PM EST by NWS Baltimore MD/Washington DC",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41d405b4cb2485645a15f31adf848523eb9b735b.001.1",
+     "at": "2026-12-24T17:52:23.093Z",
      "weight": 0.15
     },
     {
      "kind": "weather",
      "level": "elevated",
-     "headline": "Gale Warning in force",
-     "detail": "Gale Warning issued December 24 at 4:17AM EST until December 24 at 1:00PM EST by NWS Baltimore MD/Washington DC",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.813b952c8eed17444e02bea9ec0fb3efc4ada3c7.001.1",
-     "at": "2026-12-24T11:06:06.870Z",
+     "headline": "Gale Watch in force",
+     "detail": "Gale Watch issued December 24 at 12:34PM EST until December 25 at 5:00PM EST by NWS Baltimore MD/Washington DC",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41d405b4cb2485645a15f31adf848523eb9b735b.001.3",
+     "at": "2026-12-24T17:52:23.093Z",
      "weight": 0.15
     }
    ],
    "gaps": [
     "no USGS gauge within ~13 km"
    ],
-   "verdict": "Gale Watch in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "CUY-00002-1441",
-   "state": "OH",
-   "waterway": "Cuyahoga River",
-   "lat": 41.49481,
-   "lng": -81.70729,
-   "score": 0.38,
-   "signals": [
-    {
-     "kind": "river",
-     "level": "elevated",
-     "headline": "Cuyahoga River rising 0.81 ft in 24 h",
-     "detail": "Cuyahoga River at Independence OH: stage 4.61 ft, discharge 1,130 cfs, up 0.81 ft over 24 h.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
-     "at": "2026-12-24T04:45:00.000-05:00",
-     "weight": 0.18
-    }
-   ],
-   "gaps": [],
-   "verdict": "Cuyahoga River rising 0.81 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "CUY-00006-1456",
-   "state": "OH",
-   "waterway": "Cuyahoga River",
-   "lat": 41.49423,
-   "lng": -81.70286,
-   "score": 0.38,
-   "signals": [
-    {
-     "kind": "river",
-     "level": "elevated",
-     "headline": "Cuyahoga River rising 0.81 ft in 24 h",
-     "detail": "Cuyahoga River at Independence OH: stage 4.61 ft, discharge 1,130 cfs, up 0.81 ft over 24 h.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
-     "at": "2026-12-24T04:45:00.000-05:00",
-     "weight": 0.18
-    }
-   ],
-   "gaps": [],
-   "verdict": "Cuyahoga River rising 0.81 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "CUY-00010-1613",
-   "state": "OH",
-   "waterway": "Cuyahoga River",
-   "lat": 41.49941,
-   "lng": -81.67162,
-   "score": 0.38,
-   "signals": [
-    {
-     "kind": "river",
-     "level": "elevated",
-     "headline": "Cuyahoga River rising 0.81 ft in 24 h",
-     "detail": "Cuyahoga River at Independence OH: stage 4.61 ft, discharge 1,130 cfs, up 0.81 ft over 24 h.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
-     "at": "2026-12-24T04:45:00.000-05:00",
-     "weight": 0.18
-    }
-   ],
-   "gaps": [],
-   "verdict": "Cuyahoga River rising 0.81 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "CUY-00490-0010",
-   "state": "OH",
-   "waterway": "Cuyahoga River",
-   "lat": 41.47977,
-   "lng": -81.66805,
-   "score": 0.38,
-   "signals": [
-    {
-     "kind": "river",
-     "level": "elevated",
-     "headline": "Cuyahoga River rising 0.81 ft in 24 h",
-     "detail": "Cuyahoga River at Independence OH: stage 4.61 ft, discharge 1,130 cfs, up 0.81 ft over 24 h.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
-     "at": "2026-12-24T04:45:00.000-05:00",
-     "weight": 0.18
-    }
-   ],
-   "gaps": [],
-   "verdict": "Cuyahoga River rising 0.81 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Gale Warning in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Brooklyn",
@@ -1127,7 +972,7 @@
      "headline": "Gale Warning in force",
      "detail": "Gale Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.002.1",
-     "at": "2026-12-24T11:06:05.881Z",
+     "at": "2026-12-24T17:52:25.378Z",
      "weight": 0.15
     }
    ],
@@ -1135,6 +980,69 @@
     "no USGS gauge within ~13 km"
    ],
    "verdict": "Gale Warning in force. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "Chesapeake City",
+   "state": "MD",
+   "waterway": "Chesapeake and Delaware Canal",
+   "lat": 39.5285398,
+   "lng": -75.8141971,
+   "score": 0.35,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "high",
+     "headline": "Nearby gauge rising 3.78 ft in 24 h",
+     "detail": "CHRISTINA RIVER AT COOCHS BRIDGE, DE: stage 7.89 ft, discharge 410 cfs, up 3.78 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01478000/",
+     "at": "2026-12-24T12:15:00.000-05:00",
+     "weight": 0.15
+    }
+   ],
+   "gaps": [],
+   "verdict": "Nearby gauge rising 3.78 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "LUC-00002-1862",
+   "state": "OH",
+   "waterway": "Maumee River",
+   "lat": 41.64126,
+   "lng": -83.53514,
+   "score": 0.35,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "high",
+     "headline": "Nearby gauge rising 3.02 ft in 24 h",
+     "detail": "Ottawa River at University of Toledo, Toledo OH: stage 6.95 ft, discharge 343 cfs, up 3.02 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04177000/",
+     "at": "2026-12-24T11:30:00.000-05:00",
+     "weight": 0.15
+    }
+   ],
+   "gaps": [],
+   "verdict": "Nearby gauge rising 3.02 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "LUC-01W02-0002",
+   "state": "OH",
+   "waterway": "Maumee River",
+   "lat": 41.65165,
+   "lng": -83.52704,
+   "score": 0.35,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "high",
+     "headline": "Nearby gauge rising 3.02 ft in 24 h",
+     "detail": "Ottawa River at University of Toledo, Toledo OH: stage 6.95 ft, discharge 343 cfs, up 3.02 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04177000/",
+     "at": "2026-12-24T11:30:00.000-05:00",
+     "weight": 0.15
+    }
+   ],
+   "gaps": [],
+   "verdict": "Nearby gauge rising 3.02 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Mackinac",
@@ -1148,9 +1056,9 @@
      "kind": "weather",
      "level": "elevated",
      "headline": "Gale Warning in force",
-     "detail": "Gale Warning issued December 24 at 4:03AM EST until December 26 at 4:00AM EST by NWS Gaylord MI",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1124b92cacaf7091f8baa7078e112d8276d6179.002.1",
-     "at": "2026-12-24T11:06:02.738Z",
+     "detail": "Gale Warning issued December 24 at 9:37AM EST until December 26 at 4:00AM EST by NWS Gaylord MI",
+     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.478cb3f676a330460af9b0b7dd7bed7d0629560e.002.1",
+     "at": "2026-12-24T17:52:23.425Z",
      "weight": 0.15
     }
    ],
@@ -1173,7 +1081,7 @@
      "headline": "Wind Advisory in force",
      "detail": "Wind Advisory issued December 24 at 1:12AM EST until December 24 at 4:00PM EST by NWS Burlington VT",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82ba55a876020a474356a0e763aded672883f68c.003.1",
-     "at": "2026-12-24T11:06:08.620Z",
+     "at": "2026-12-24T17:52:26.580Z",
      "weight": 0.15
     }
    ],
@@ -1183,48 +1091,88 @@
    "verdict": "Wind Advisory in force. On the NTSB list with no vessel-collision assessment on record."
   },
   {
-   "name": "Verrazano Narrows",
-   "state": "NY",
-   "waterway": "The Narrows",
-   "lat": 40.6063358,
-   "lng": -74.0454441,
-   "score": 0.35,
-   "signals": [
-    {
-     "kind": "weather",
-     "level": "elevated",
-     "headline": "Gale Warning in force",
-     "detail": "Gale Warning issued December 24 at 2:14AM EST until December 24 at 10:00PM EST by NWS Upton NY",
-     "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.002.1",
-     "at": "2026-12-24T11:06:04.823Z",
-     "weight": 0.15
-    }
-   ],
-   "gaps": [
-    "RICHMOND CREEK AT LIGHTHOUSE AVE AT RICHMOND NY: stage steady at 1.29 ft over 24 h"
-   ],
-   "verdict": "Gale Warning in force. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Chesapeake City",
-   "state": "MD",
-   "waterway": "Chesapeake and Delaware Canal",
-   "lat": 39.5285398,
-   "lng": -75.8141971,
-   "score": 0.29,
+   "name": "CUY-00002-1441",
+   "state": "OH",
+   "waterway": "Cuyahoga River",
+   "lat": 41.49481,
+   "lng": -81.70729,
+   "score": 0.28,
    "signals": [
     {
      "kind": "river",
-     "level": "elevated",
-     "headline": "Nearby gauge rising 1.30 ft in 24 h",
-     "detail": "CHRISTINA RIVER AT COOCHS BRIDGE, DE: stage 5.43 ft, discharge 129 cfs, up 1.30 ft over 24 h — this gauge is not on the channel the NTSB record names.",
-     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/01478000/",
-     "at": "2026-12-24T05:15:00.000-05:00",
-     "weight": 0.09
+     "level": "notable",
+     "headline": "Cuyahoga River rising 0.65 ft in 24 h",
+     "detail": "Cuyahoga River at Independence OH: stage 4.48 ft, discharge 1,070 cfs, up 0.65 ft over 24 h.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
+     "at": "2026-12-24T12:30:00.000-05:00",
+     "weight": 0.08
     }
    ],
    "gaps": [],
-   "verdict": "Nearby gauge rising 1.30 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Cuyahoga River rising 0.65 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "CUY-00006-1456",
+   "state": "OH",
+   "waterway": "Cuyahoga River",
+   "lat": 41.49423,
+   "lng": -81.70286,
+   "score": 0.28,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "notable",
+     "headline": "Cuyahoga River rising 0.65 ft in 24 h",
+     "detail": "Cuyahoga River at Independence OH: stage 4.48 ft, discharge 1,070 cfs, up 0.65 ft over 24 h.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
+     "at": "2026-12-24T12:30:00.000-05:00",
+     "weight": 0.08
+    }
+   ],
+   "gaps": [],
+   "verdict": "Cuyahoga River rising 0.65 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "CUY-00010-1613",
+   "state": "OH",
+   "waterway": "Cuyahoga River",
+   "lat": 41.49941,
+   "lng": -81.67162,
+   "score": 0.28,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "notable",
+     "headline": "Cuyahoga River rising 0.65 ft in 24 h",
+     "detail": "Cuyahoga River at Independence OH: stage 4.48 ft, discharge 1,070 cfs, up 0.65 ft over 24 h.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
+     "at": "2026-12-24T12:30:00.000-05:00",
+     "weight": 0.08
+    }
+   ],
+   "gaps": [],
+   "verdict": "Cuyahoga River rising 0.65 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+  },
+  {
+   "name": "CUY-00490-0010",
+   "state": "OH",
+   "waterway": "Cuyahoga River",
+   "lat": 41.47977,
+   "lng": -81.66805,
+   "score": 0.28,
+   "signals": [
+    {
+     "kind": "river",
+     "level": "notable",
+     "headline": "Cuyahoga River rising 0.65 ft in 24 h",
+     "detail": "Cuyahoga River at Independence OH: stage 4.48 ft, discharge 1,070 cfs, up 0.65 ft over 24 h.",
+     "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/04208000/",
+     "at": "2026-12-24T12:30:00.000-05:00",
+     "weight": 0.08
+    }
+   ],
+   "gaps": [],
+   "verdict": "Cuyahoga River rising 0.65 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Antioch",
@@ -1240,7 +1188,7 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:56.541Z",
+     "at": "2026-12-24T17:52:20.986Z",
      "weight": 0.05
     }
    ],
@@ -1263,7 +1211,7 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:51.173Z",
+     "at": "2026-12-24T17:52:20.968Z",
      "weight": 0.05
     }
    ],
@@ -1286,7 +1234,7 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:51.162Z",
+     "at": "2026-12-24T17:52:14.733Z",
      "weight": 0.05
     }
    ],
@@ -1309,12 +1257,12 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:55.350Z",
+     "at": "2026-12-24T17:52:14.741Z",
      "weight": 0.05
     }
    ],
    "gaps": [
-    "REDWOOD C A HWY 1 BRIDGE A MUIR BEACH CA: stage steady at 1.05 ft over 24 h"
+    "REDWOOD C A HWY 1 BRIDGE A MUIR BEACH CA: stage steady at 1.04 ft over 24 h"
    ],
    "verdict": "Marine Weather Statement in force. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1332,7 +1280,7 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:55.483Z",
+     "at": "2026-12-24T17:52:20.568Z",
      "weight": 0.05
     }
    ],
@@ -1355,7 +1303,7 @@
      "headline": "Marine Weather Statement in force",
      "detail": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
      "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.235ff92dd1c8ac25df3e5b0c8c0df00e037bd682.001.1",
-     "at": "2026-12-24T11:05:54.050Z",
+     "at": "2026-12-24T17:52:14.747Z",
      "weight": 0.05
     }
    ],
@@ -1375,15 +1323,15 @@
     {
      "kind": "river",
      "level": "notable",
-     "headline": "Nearby gauge rising 0.42 ft in 24 h",
-     "detail": "ASHWAUBENON CREEK AT GRANT ST NR WEST DEPERE, WI: stage 4.49 ft, discharge 8 cfs, up 0.42 ft over 24 h — this gauge is not on the channel the NTSB record names.",
+     "headline": "Nearby gauge rising 0.39 ft in 24 h",
+     "detail": "ASHWAUBENON CREEK AT GRANT ST NR WEST DEPERE, WI: stage 4.49 ft, discharge 8 cfs, up 0.39 ft over 24 h — this gauge is not on the channel the NTSB record names.",
      "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/040850684/",
-     "at": "2026-12-24T04:00:00.000-06:00",
+     "at": "2026-12-24T11:00:00.000-06:00",
      "weight": 0.04
     }
    ],
    "gaps": [],
-   "verdict": "Nearby gauge rising 0.42 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
+   "verdict": "Nearby gauge rising 0.39 ft in 24 h. On the NTSB list with no vessel-collision assessment on record."
   },
   {
    "name": "Astoria-Megler",
@@ -1407,7 +1355,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "WICKFORD TIDE GAGE NORTH KINGSTOWN, RI: tidal record, 5.59 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "WICKFORD TIDE GAGE NORTH KINGSTOWN, RI: tidal record, 5.88 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1420,20 +1368,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "USGS unreachable: fetch failed"
-   ],
-   "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Greater New Orleans",
-   "state": "LA",
-   "waterway": "Mississippi River",
-   "lat": 29.9377577,
-   "lng": -90.0568725,
-   "score": 0.2,
-   "signals": [],
-   "gaps": [
-    "Mississippi River at Belle Chasse, LA: tidal record, 1.02 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "SAN DIEGO R A FASHION VALLEY AT SAN DIEGO CA: stage steady at 2.74 ft over 24 h"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1446,7 +1381,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "Cedar Bayou at I-10 nr Mont Belvieu, TX: stage steady at 1.14 ft over 24 h"
+    "Cedar Bayou at I-10 nr Mont Belvieu, TX: stage steady at -0.58 ft over 24 h"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1459,20 +1394,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "Mississippi River at Baton Rouge, LA: tidal record, 0.45 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
-   ],
-   "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
-  },
-  {
-   "name": "Huey P. Long",
-   "state": "LA",
-   "waterway": "Mississippi River",
-   "lat": 29.9421682,
-   "lng": -90.1665627,
-   "score": 0.2,
-   "signals": [],
-   "gaps": [
-    "L. Cataouatche at Whiskey Canal S of Waggaman, LA: stage steady over 24 h"
+    "Mississippi River at Baton Rouge, LA: tidal record, 0.44 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1498,7 +1420,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "ST. JOHNS RIVER AT JACKSONVILLE, FL: tidal record, 2.51 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "ST. JOHNS RIVER AT JACKSONVILLE, FL: tidal record, 2.35 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1511,7 +1433,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "USGS unreachable: fetch failed"
+    "no USGS gauge within ~13 km"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1524,7 +1446,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "USGS unreachable: fetch failed"
+    "WILLAMETTE RIVER AT PORTLAND, OR: tidal record, 3.26 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1537,7 +1459,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "FROG CREEK NEAR RUBONIA FL: tidal record, 0.62 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "USGS unreachable: fetch failed"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1550,7 +1472,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "SAVANNAH RIVER AT GA 25, AT PORT WENTWORTH, GA: tidal record, 10.77 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "SAVANNAH RIVER AT GA 25, AT PORT WENTWORTH, GA: tidal record, 10.63 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1563,7 +1485,7 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "no USGS gauge within ~13 km"
+    "USGS unreachable: fetch failed"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   },
@@ -1576,15 +1498,15 @@
    "score": 0.2,
    "signals": [],
    "gaps": [
-    "MYSTIC R AT AMELIA EARHART DAM NR SOMERVILLE, MA: tidal record, 0.42 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
+    "MYSTIC R AT AMELIA EARHART DAM NR SOMERVILLE, MA: tidal record, 0.43 ft range over 24 h — a daily change here is the tide, not a trend, so no scour signal can be read from it"
    ],
    "verdict": "Nothing live against it today. On the NTSB list with no vessel-collision assessment on record."
   }
  ],
  "escalated": [
   "Benjamin Franklin",
-  "Betsy Ross",
-  "Commodore Barry"
+  "Commodore Barry",
+  "Delaware River Turnpike"
  ],
  "sources": [
   {
@@ -1601,5 +1523,5 @@
   }
  ],
  "briefs": [],
- "briefGap": "28 structures met the escalation threshold on readings alone, and this run wrote about none of them: it had no GROQ_API_KEY and MIREYE_API_TOKEN. The readings are the whole of what it produced. They were still measured, timestamped and published on schedule."
+ "briefGap": "29 structures met the escalation threshold on readings alone, and this run wrote about none of them: it had no GROQ_API_KEY and MIREYE_API_TOKEN. The readings are the whole of what it produced. They were still measured, timestamped and published on schedule."
 }
